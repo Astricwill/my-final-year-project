@@ -5,9 +5,14 @@ This project processes and analyzes a student lifestyle dataset from Topfaith Un
 ## What this project includes
 
 - `preprocessing.ipynb`: A Jupyter notebook that performs the full preprocessing workflow and model evaluation.
+- `ui.py`: An interactive Streamlit dashboard for exploring the cleaned data and predicting lifestyle categories.
 - `data/Lifestyle Dataset of Students at Topfaith University.csv`: The original raw dataset used for analysis.
 - `Cleaned_dataset.csv`: The cleaned dataset produced after preprocessing.
 - `Graph.pdf`: A generated graph report or visual summary (if available).
+
+## Streamlit dashboard
+
+Run `streamlit run ui.py` from the project directory to open the dashboard. Use its tabs to review dataset summaries, filter and visualize student responses, and try the lifestyle prediction model. The dashboard uses the active Streamlit theme, so its colors adapt to light and dark modes.
 
 ## Notebook workflow
 
